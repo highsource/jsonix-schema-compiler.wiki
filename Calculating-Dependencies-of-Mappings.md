@@ -12,3 +12,4 @@ In these use cases Jsonix Schema Compiler has to answer question like:
 * What other mappings does the given mapping depend on?
 * Which items in this mapping are required by some other mapping?
 
+This document describes how mapping dependencies are calculated.
