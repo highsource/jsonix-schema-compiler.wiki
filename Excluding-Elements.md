@@ -8,7 +8,7 @@
 </jsonix:excludes>
 ```
 
-Excludes the element declaration from the mapping.
+Excludes the global element declaration from the mapping.
 
 # Configuration attributes
 
