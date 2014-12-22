@@ -3,7 +3,7 @@
   * [[XJC Plugin Usage]]
   * [[Maven Usage]]
 * [[Basic Concepts]]
-  * [[Overview]]
+  * [[Compilation Overview]]
   * [[Schema]]
   * [[Model]]
   * [[Modules and Mappings]]
