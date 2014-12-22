@@ -3,7 +3,7 @@
   * [[XJC Plugin Usage]]
   * [[Maven Usage]]
 * [[Generation]]
-  * [[X]]
+  * [[Generating Mapping Dependencies Property]]
 * [[Configuration]]
   * [[Binding Files]]
   * [[Modules Configuration]]
