@@ -5,7 +5,8 @@ Jsonix Schema Compiler command-line tool is based on the [XJC](https://docs.orac
 ## Usage ##
 
 ```
-java -jar jsonix-schema-compiler-full.jar [-options ...] <schema file/URL/dir/jar> ... [-b <bindinfo>] ...
+java -jar jsonix-schema-compiler-full.jar [-options ...] \
+  <schema file/URL/dir/jar> ... [-b <bindinfo>] ...
 ```
 
 
@@ -14,7 +15,6 @@ java -jar jsonix-schema-compiler-full.jar [-options ...] <schema file/URL/dir/ja
 ## Options ##
 
 ## Main options ##
-
 
 * `-nv` - do not perform strict validation of the input schema(s).
 * `-b <file/dir>` - specify external bindings files (each `<file>` must have its own `-b`). If a directory is given, `**/*.xjb` is searched.
