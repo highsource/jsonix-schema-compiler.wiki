@@ -5,8 +5,10 @@ Jsonix Schema Compiler command-line tool is based on the [XJC](https://docs.orac
 ## Usage ##
 
 ```
-java -jar jsonix-schema-compiler-full.jar [-options ...] \
-  <schema file/URL/dir/jar> ... [-b <bindinfo>] ...
+java -jar jsonix-schema-compiler-full.jar
+  [-options ...]
+  <schema file/URL/dir/jar> ...
+  [-b <bindinfo>] ...
 ```
 
 If dir is specified, all schema files in it will be compiled.
