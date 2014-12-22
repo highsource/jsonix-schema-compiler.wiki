@@ -15,6 +15,7 @@
       * [[Including Elements]]
       * [[Including Properties]]
       * [[Including Dependencies of Other Mappings]]
+      * [[Calculating Dependencies of Other Mppings]]
     * [[Excludes Configuration]]
       * [[Excluding Types]]
       * [[Excluding Elements]]
