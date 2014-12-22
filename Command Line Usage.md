@@ -41,6 +41,14 @@ If dir is specified, all schema files in it will be compiled.
 ## Examples ##
 
 ```
+java -jar jsonix-schema-compiler-full.jar -p PO purchaseorder.xsd 
+```
+
+Compiles the `purchaseorder.xsd`, generates files in the current directory but uses `PO` as package name. This will produce a `PO` mapping module in the file `PO.js` in the current directory.
+
+***
+
+```
 java -jar jsonix-schema-compiler-full.jar
   -compact -logLevel TRACE
   -d mappings
