@@ -16,7 +16,7 @@
 
 # Configuration attributes and elements #
 
-* `package` - name of the target package, **required**. See [[Association Configuration Elements with Schemas]].
+* `package` - name of the target package, **required**. See [[Associating Configuration Elements with Schemas]].
 * `name` - name of the mapping, optional. If omitted, will be generated based on the name of the target `package`. If target package is unnamed, the `Mapping` name will be used. Otherwise all `.` will be replaced with `_`. So for `org.hisrc.jsonix.demos.po` the result would be `org_hisrc_jsonix_demos_po`.
 * `id` - unique `id` of the mapping, optional. If omitted, will be generated based on the name of the mapping.
 * `defaultElementNamespaceURI` - default element namespace URI for the mapping, optional. If omitted, will be calculated automatically as the most used element namespace URI in the mapping.
