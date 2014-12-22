@@ -2,9 +2,11 @@
   * [[Command-Line Usage]]
   * [[XJC Plugin Usage]]
   * [[Maven Usage]]
+
 * [[Generation]]
   * [[Generating Mapping Dependencies Property]]
 * [[Configuration]]
+  * [[Basic Structure]]
   * [[Binding Files]]
   * [[Association Configuration Elements with Schemas]]
   * [[Top-Level Configuration Elements]]
