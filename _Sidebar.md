@@ -6,6 +6,7 @@
   * [[Generating Mapping Dependencies Property]]
 * [[Configuration]]
   * [[Binding Files]]
+  * [[Association Configuration Elements with Schemas]
   * [[Modules Configuration]]
   * [[Module Configuration]]
   * [[Mapping Configuration]]
