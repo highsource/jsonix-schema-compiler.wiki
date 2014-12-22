@@ -4,7 +4,6 @@
   * [[Maven Usage]]
 * [[Basic Concepts]]
   * [[Compilation Overview]]
-  * [[Schema]]
   * [[Model]]
   * [[Modules and Mappings]]
 * [[Generation]]
