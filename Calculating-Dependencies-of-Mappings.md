@@ -13,3 +13,5 @@ In these use cases Jsonix Schema Compiler has to answer question like:
 * Which items in this mapping are required by some other mapping?
 
 This document describes how mapping dependencies are calculated.
+
+TODO
