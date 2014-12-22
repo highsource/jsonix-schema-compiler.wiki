@@ -11,7 +11,7 @@ java -jar jsonix-schema-compiler-full.jar
   [-b <bindinfo>] ...
 ```
 
-If dir is specified, all schema files in it will be compiled.
+If `dir` is specified, all schema files in this directory will be compiled.
 
 ## Options ##
 
