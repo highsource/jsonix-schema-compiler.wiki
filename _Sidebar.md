@@ -7,7 +7,7 @@
 * [[Configuration]]
   * [[Binding Files]]
   * [[Association Configuration Elements with Schemas]]
-  * [[Modules Configuration]]
+  * [[Top-Level Configuration Elements]]
   * [[Module Configuration]]
   * [[Mapping Configuration]]
     * [[Includes Configuration]]
