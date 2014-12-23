@@ -69,4 +69,3 @@ A binding file may contain the following configuration elements:
 * `module` - [[module configuration]].
 * `output` - default [[output configuration]].
 * `mapping` - [[mapping configuration]] (will be automatically wrapped into a module).
-* `packageMapping` - deprecated [[mapping configuration]].
