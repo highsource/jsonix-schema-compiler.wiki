@@ -3,8 +3,6 @@
   * [[XJC Plugin Usage]]
   * [[Maven Usage]]
 * [[Basic Concepts]]
-  * [[Compilation Overview]]
-  * [[Model]]
   * [[Modules and Mappings]]
 * [[Generation]]
   * [[Generating Mapping Dependencies Property]]
