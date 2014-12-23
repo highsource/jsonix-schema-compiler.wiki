@@ -10,7 +10,7 @@ Please refer to the following pages for more information.
 
 * [[Configuration in Binding Files]]
 * [[Module Configuration]]
-* [[Mapping Confiiguration]]
+* [[Mapping Configuration]]
 * [[Output Configuration]]
 
 # Examples
@@ -37,7 +37,7 @@ java -jar jsonix-schema-compiler-full.jar -b bindings.xjb purchaseorder.xsd
 
 Example of the `bindings.xjb` file:
 
-```
+```xml
 <jaxb:bindings
     version="1.0"
     xmlns:jaxb="http://java.sun.com/xml/ns/jaxb" 
@@ -61,7 +61,7 @@ Also generates the `PO.js` module which exports the `PO` mapping.
 
 ## Configuring the default output
 
-```
+```xml
 <jsonix:output naming="standard" fileName="#{module.name}.std.js"/>
 <jsonix:output naming="compact" fileName="#{module.name}.cmp.js"/>
 ```
@@ -70,7 +70,7 @@ Generates `PO.std.js` with standard naming and `PO.cmp.js` with compact naming.
 
 ## Configuring the mapping
 
-```
+```xml
 <jsonix:mapping package="com.acme.foo.po" name="PurOrd"/>
 ```
 
