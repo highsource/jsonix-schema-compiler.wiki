@@ -21,7 +21,7 @@ The typical bindings file is structured as follows:
 			<jaxb:package name="com.acme.foo.myschema"/>
 		</jaxb:schemaBindings>
 
-		<!-- Furthe customization elements -->
+		<!-- Further customization elements -->
 
 	</jaxb:bindings>
 </jaxb:bindings>
