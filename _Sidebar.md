@@ -5,7 +5,7 @@
 * [[Basic Concepts]]
   * [[Modules and Mappings]]
 * [[Generation]]
-  * [[Generating Mapping Dependencies Property]]
+  * [[Generating the Mapping Dependencies Property]]
 * [[Configuration]]
   * [[Configuration in Binding Files]]
   * [[Module Configuration]]
