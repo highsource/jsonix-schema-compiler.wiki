@@ -5,7 +5,7 @@
   naming="compact|standard"
   fileName="${module.name}.compact.js"/>
 ```
-Configures output (naming strategy and file name pattern) for modules. Each output will be applied to each of the compiled Jsonix modules. This allow writing one module in different output files using different naming strategies.
+Configures output (naming strategy and file name pattern) for modules.
 
 # Configuration attributes
 
@@ -14,9 +14,10 @@ Configures output (naming strategy and file name pattern) for modules. Each outp
   * `${module.name}.js` if `naming` is `standard`.
   * `${module.name}.compact.js` if `naming` is `compact`.
 
-# Usage
+# Module output configuration
 
-Output configuration may be declared in the following places:
+If the `output` is [[configured within module|Module Configuration]], it will be used to write out the module's JavaScript. Every `output` configured for the module will generate its own JavaScript file (named based on the `fileName` pattern) using the configured naming strategy (determined based on the `naming` attribute).
 
-* [[Top-Level Configuration Element|Top-Level Configuration Elements]] - configures default outputs for modules, optional. If some module does not declare any output configuration, default output configuration will be applied. If no default output is configured on the top level, at least one default output configuration will be created implicitly, based on the default naming strategy.
-* [[Module Configuration]] - configures outputs for the given module. If omitted, default output configuration will be applied.
+# Default output configuration
+
+If the `output` is configured on the top level (i.e. not within any module), it provides default output configuration for modules. If some module does not declare any output configuration, default output configuration will be applied. If no default output is configured on the top level, at least one default output configuration will be created implicitly, based on the default naming strategy.
