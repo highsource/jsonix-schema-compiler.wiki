@@ -11,11 +11,7 @@ Typical usage is as follows:
 * Make your package depend on `jsonix`.
 * Invoke the Jsonix Schema Compiler in the `scripts/preinstall`
 
-
 ## Example
-
-
-* Make 
 
 ```javascript
 {
