@@ -79,7 +79,7 @@ Generates a `PurOrd.js` which exports the `PurOrd` mapping
 ## Configuring the module
 
 ```xml
-<jsonix:module name="PurchaseOrder>
+<jsonix:module name="PurchaseOrder">
     <jsonix:mapping package="com.acme.foo.po" name="PO"/>
     <jsonix:output naming="compact" fileName="${module.name}.js"/>
     <jsonix:output naming="standard" fileName="${module.name}.standard.js"/>
