@@ -26,7 +26,6 @@
             </goals>
             <configuration>
               <extension>true</extension>
-              <addCompileSourceRoot>false</addCompileSourceRoot>
               <args>
                 <arg>-Xjsonix</arg>
                 <arg>-Xjsonix-compact</arg>
