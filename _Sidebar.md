@@ -1,6 +1,6 @@
 * [[Usage]]
   * [[Command-Line Usage]]
-  * [[XJC Plugin Usage]]
+  * [[Ant Usage]]
   * [[Maven Usage]]
 * [[Basic Concepts]]
   * [[Modules and Mappings]]
