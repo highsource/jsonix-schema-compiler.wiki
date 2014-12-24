@@ -2,6 +2,7 @@
   * [[Command-Line Usage]]
   * [[Ant Usage]]
   * [[Maven Usage]]
+  * [[NPM Usage]]
 * [[Basic Concepts]]
   * [[Modules and Mappings]]
 * [[Generation]]
