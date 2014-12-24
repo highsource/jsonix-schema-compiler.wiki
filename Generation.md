@@ -1,1 +1,1 @@
-* [[Generation the mapping dependencies property]]
+* [[Generating the Mapping Dependencies Property]]
