@@ -1,15 +1,15 @@
 # NPM usage
 
-The [Jsonix package on NPM](https://www.npmjs.com/package/jsonix) includes the schema compiler (under `lib/jsonix-schema-compiler-full.jar`). So you can invoke the schema compiler via [[command line|Command-Line Usage]] as follows:
+The [Jsonix Schema Compiler package on NPM](https://www.npmjs.com/package/jsonix-schema-compiler) includes the schema compiler (under `lib/jsonix-schema-compiler-full.jar`). So you can invoke the schema compiler via [[command line|Command-Line Usage]] as follows:
 
 ```
-java -jar node_modules/jsonix/lib/jsonix-schema-compiler-full.jar schema.xsd
+java -jar node_modules/jsonix-schema-compiler/lib/jsonix-schema-compiler-full.jar schema.xsd
 ```
 
 Typical usage is as follows:
 
-* Make your package depend on `jsonix`.
-* Invoke the Jsonix Schema Compiler in the `scripts/preinstall`
+* Make your package depend on `jsonix-schema-compiler`.
+* Invoke the Jsonix Schema Compiler in the `scripts/postinstall`
 
 ## Example
 
@@ -19,13 +19,14 @@ Typical usage is as follows:
 	...
 	"dependencies": {
 		...
-		"jsonix": "~<VERSION>"
+		"jsonix": "<VERSION>",
+		"jsonix-schema-compiler": "<VERSION>"
 		...
 	},
 	...
 	"scripts": {
 		...
-		"preinstall" : "java -jar node_modules/jsonix/lib/jsonix-schema-compiler-full.jar schema.xsd"
+		"postinstall" : "java -jar node_modules/jsonix/lib/jsonix-schema-compiler-full.jar schema.xsd"
 		...
 	}
 	...
