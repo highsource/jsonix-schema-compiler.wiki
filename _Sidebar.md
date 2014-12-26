@@ -1,6 +1,6 @@
 * [[Usage]]
   * [[Command-Line Usage]]
-  * [[XJC Plugin]]
+  * [[XJC Plugin Usage]]
   * [[Ant Usage]]
   * [[Maven Usage]]
   * [[NPM Usage]]
