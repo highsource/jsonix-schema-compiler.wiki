@@ -19,7 +19,7 @@ If `dir` is specified, all schema files in this directory will be compiled.
 
 * `-nv` - do not perform strict validation of the input schema(s).
 * `-b <file/dir>` - specify external bindings files (each `<file>` must have its own `-b`). If a directory is given, `**/*.xjb` is searched.
-* `-d <dir>` - generated files will go into this directory.
+* `-d <dir>` - generated files will go into this directory. If this directory does not exist, it will be created.
 * `-p <pkg>` - specifies the target package.
 * `-httpproxy <proxy>` - set HTTP/HTTPS proxy. Format is `[user[:password]@]proxyHost:proxyPort`.
 * `-httpproxyfile <f>` - works like `-httpproxy` but takes the argument in a file to protect password.
