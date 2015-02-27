@@ -9,7 +9,7 @@ java -jar node_modules/jsonix/lib/jsonix-schema-compiler-full.jar schema.xsd
 Typical usage is as follows:
 
 * Make your package depend on `jsonix`.
-* Invoke the Jsonix Schema Compiler in the `scripts/preinstall`
+* Invoke the Jsonix Schema Compiler in the `scripts/postinstall`
 
 ## Example
 
