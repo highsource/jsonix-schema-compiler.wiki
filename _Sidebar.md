@@ -7,7 +7,7 @@
 * [[Basic Concepts]]
   * [[Modules and Mappings]]
 * [[Generation]]
-  * [[Reserved Words]]
+  * [[Reserved Keyords]]
   * [[Generating the Mapping Dependencies Property]]
 * [[Configuration]]
   * [[Configuration in Binding Files]]
