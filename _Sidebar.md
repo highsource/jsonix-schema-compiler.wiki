@@ -9,6 +9,7 @@
 * [[Generation]]
   * [[Reserved Keywords]]
   * [[Generating the Mapping Dependencies Property]]
+  * [[XML Schema Type Names]]
 * [[Configuration]]
   * [[Configuration in Binding Files]]
   * [[Module Configuration]]
