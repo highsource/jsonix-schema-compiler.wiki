@@ -34,6 +34,7 @@
   * [[JSON Schema Configuration]]
 * [[Advanced Topics]]
   * [[Calculating Dependencies of Mappings]]
+  * [[Simplifying Properties]]
 * [[Sample Projects]]
   * [[Sample PO Project]]
 * [[Development]]
