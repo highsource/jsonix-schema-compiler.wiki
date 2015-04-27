@@ -15,5 +15,9 @@ You can turn on JSON Schema generation with one of the following options:
 Example:
 
 ```
-java -jar node_modules/jsonix-schema-compiler/lib/jsonix-schema-compiler-full.jar -d mappings schemas/purchaseorder.xsd -b bindings -generateJsonSchema
+java -jar node_modules/jsonix-schema-compiler/lib/jsonix-schema-compiler-full.jar
+  -generateJsonSchema
+  -d mappings
+  schemas/purchaseorder.xsd
+  -b bindings 
 ```
