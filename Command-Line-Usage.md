@@ -30,7 +30,8 @@ If `dir` is specified, all schema files in this directory will be compiled.
 * `-defaultNaming` (alias `-Xjsonix-defaultNaming`) - default naming strategy. Possible values are:
   * `STANDARD` - standard naming (default).
   * `COMPACT` - compact naming.
-* `-compact` (alias -`Xjsonix-compact`) - generate compact naming by default. This is the same as `-defaultNaming COMPACT`, left for backwards compatibility.
+* `-compact` (alias `-Xjsonix-compact`) - generate compact naming by default. This is the same as `-defaultNaming COMPACT`, left for backwards compatibility.
+* `-generateJsonSchema` (alias `-Xjsonix-generateJsonSchema`) - turns on [[JSON Schema generation]].
 * `-logLevel` (alias `-Xjsonix-logLevel`) - sets the logging level. Possible values are:
   * `TRACE`
   * `DEBUG`
