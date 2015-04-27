@@ -12,6 +12,7 @@
   * [[XML Schema Features]]
     * [[Generating XML Schema Type Names]]
   * [[JSON Schema Generation]]
+    * [[Turning on JSON Schema Generation]]
 * [[Configuration]]
   * [[Configuration in Binding Files]]
   * [[Module Configuration]]
