@@ -412,7 +412,7 @@ Example:
             "type":"object",
             "properties":{
                 "name":{
-                    "$ref":"http://highsource.github.io/jsonix/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/QName"
+                    "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/QName"
                 },
                 "value":{
                     "$ref":"#/definitions/CodeType"
