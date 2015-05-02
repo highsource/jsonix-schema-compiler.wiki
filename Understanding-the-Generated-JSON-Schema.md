@@ -8,7 +8,7 @@ We'll start with a single-maping module, that is, a module which contains just o
 
 The JSON Schema for a single-mapping module will contain:
 
-* the [`id`](http://json-schema.org/latest/json-schema-core.html#rfc.section.7.2.2) of the schema.
+* the [`id`](http://json-schema.org/latest/json-schema-core.html#rfc.section.7.2.2) of the schema (see [[Mapping Configuration]]);
 * the [`definitions`](http://json-schema.org/latest/json-schema-validation.html#rfc.section.5.5.7) sections which declares complex and enum types;
 * the [`anyOf`](http://json-schema.org/latest/json-schema-validation.html#rfc.section.5.5.4) section which lists possible top-level elements as qualified name/expected value type pair.
 
@@ -16,7 +16,7 @@ Here's what it looks like:
 
 ```json
 {
-    "id":"PurchaseOrder.jsonschema#",
+    "id":"MyMapping.jsonschema#",
     "definitions":{
         "MyComplexType":{ "type":"object", ... },
         "MyEnumType":{ "type":"string", ... },
@@ -43,4 +43,26 @@ Here's what it looks like:
 }
 ```
 
+# Multi-mapping module
 
+If the module contains several mappings, it's structure will be a bit more complex:
+
+* the module schema will get its own schema `id` (see [[Module Configuration]]);
+* the `definitions` sections will contain schemas for individual mappings;
+* the `anyOf` section will refer to the schemas of the individual mappings via `$ref` - `id`.
+
+Here's what it looks like:
+
+```json
+{
+    "id":"A_B.jsonschema#",
+    "definitions":{
+        "A":{"id":"A.jsonschema#", "definitions" : {...}, "anyOf" : [ ... ]}
+        "B":{"id":"B.jsonschema#", "definitions" : {...}, "anyOf" : [ ... ]}
+    },
+    "anyOf":[
+        { "$ref":"A.jsonschema#" },
+        { "$ref":"B.jsonschema#" }
+    ]
+}
+```
