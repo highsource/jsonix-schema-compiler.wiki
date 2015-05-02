@@ -16,7 +16,6 @@
     * [[Understanding the Generated JSON Schema]]
     * [[Using the Generated JSON Schema]]
     * [[Limitations of the JSON Schema Generation]] 
-    * [[Customizing JSON Schema Generation]]
 * [[Configuration]]
   * [[Configuration in Binding Files]]
   * [[Module Configuration]]
