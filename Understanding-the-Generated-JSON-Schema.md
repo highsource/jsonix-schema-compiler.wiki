@@ -133,6 +133,7 @@ Example:
     }
     "anyOf":[ ... ]
 }
+```
 
 ## Complex types
 
@@ -176,6 +177,7 @@ Example:
         "country"
     ]
 }
+```
 
 ## Inheritance
 
