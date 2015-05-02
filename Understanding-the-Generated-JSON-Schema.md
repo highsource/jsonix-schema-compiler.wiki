@@ -201,7 +201,7 @@ Example:
             "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/string"
         }
     ],
-    "enum":["onLoad", "onRequest", "other", "none'],
+    "enum":["onLoad", "onRequest", "other", "none"],
     "typeType":"enumInfo",
     "typeName":{
         "localPart":"actuateType",
@@ -375,6 +375,84 @@ The element property contains the following additional sections:
 
 ## Element reference property
 
+Example:
+
+```json
+"name":{
+    "title":"name",
+    "allOf":[
+        {
+            "type":"object",
+            "properties":{
+                "name":{
+                    "$ref":"http://highsource.github.io/jsonix/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/QName"
+                },
+                "value":{
+                    "$ref":"#/definitions/CodeType"
+                }
+            },
+            "elementName":{
+                "localPart":"name",
+                "namespaceURI":"http://www.opengis.net/gml"
+            }
+        }
+    ],
+    "propertyType":"elementRef",
+    "elementName":{
+        "localPart":"name",
+        "namespaceURI":"http://www.opengis.net/gml"
+    }
+}
+```
+
 ## Element references property
+
+Example:
+
+```json
+"scalarValueList":{
+    "title":"scalarValueList",
+    "allOf":[
+        {
+            "anyOf":[
+                {
+                    "type":"object",
+                    "properties":{
+                        "name":{
+                            "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/QName"
+                        },
+                        "value":{
+                            "$ref":"#/definitions/MeasureOrNullListType"
+                        }
+                    },
+                    "elementName":{
+                        "localPart":"QuantityList",
+                        "namespaceURI":"http://www.opengis.net/gml"
+                    }
+                },
+                {
+                    "type":"object",
+                    "properties":{
+                        "name":{
+                            "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/QName"
+                        },
+                        "value":{
+                            "type":"array",
+                            "items":{
+                                "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/string"
+                            }
+                        }
+                    },
+                    "elementName":{
+                        "localPart":"CountList",
+                        "namespaceURI":"http://www.opengis.net/gml"
+                    }
+                }
+            ]
+        }
+    ],
+    "propertyType":"elementRefs"
+}
+```
 
 ## Any element property
