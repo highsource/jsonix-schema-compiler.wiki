@@ -10,4 +10,5 @@ JSON Schema generation is explain in the following pages:
 * [[Turning on JSON Schema Generation]]
 * [[Understanding the Generated JSON Schema]]
 * [[Using the generated JSON Schema]]
-
+* [[JSON Schema for XML Schema]]
+* [[JSON Schema for Jsonix]]
