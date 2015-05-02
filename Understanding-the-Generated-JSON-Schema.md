@@ -130,7 +130,7 @@ Example:
         "PurchaseOrderType":{ ... },
         "USAddress":{ ... },
         "Items":{ ... },
-    }
+    },
     "anyOf":[ ... ]
 }
 ```
@@ -179,6 +179,36 @@ Example:
 }
 ```
 
+## Enum types
+
+Enum types will be represented in JSON Schema as follows:
+
+* `title` is the name of the type;
+* enum types are considered to extend their base type (see the [[#Inheritance]] section below);
+* **TODO - to be implemented** the `enum` section lists the possible enum values;
+
+Additional, non-standard sections are:
+
+* `typeType` is `enumInfo`;
+* `typeName` is the qualified name of the type in the originating XML Schema;
+
+Example:
+
+```json
+"ActuateType":{
+    "allOf":[
+        {
+            "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/string"
+        }
+    ],
+    "enum":["onLoad", "onRequest", "other", "none'],
+    "typeType":"enumInfo",
+    "typeName":{
+        "localPart":"actuateType",
+        "namespaceURI":"http://www.w3.org/1999/xlink"
+    }
+}
+```
 ## Inheritance
 
 If the type extends another type, then it's schema is combined with the schema of the base type using the `allOf` keyword.
