@@ -23,7 +23,7 @@ Generates:
 
 Here's a example of the [generated JSON Schema](https://github.com/highsource/jsonix-schema-compiler/blob/master/demos/po-npm/mappings/PurchaseOrder.jsonschema).
 
-JSON Schema generation is explain in the following pages:
+JSON Schema generation is explained in the following pages:
 
 * [[Turning on JSON Schema Generation]]
 * [[Understanding the Generated JSON Schema]]
