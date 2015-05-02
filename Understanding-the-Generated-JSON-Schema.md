@@ -57,7 +57,7 @@ Here's what it looks like:
 {
     "id":"A_B.jsonschema#",
     "definitions":{
-        "A":{"id":"A.jsonschema#", "definitions" : {...}, "anyOf" : [ ... ]}
+        "A":{"id":"A.jsonschema#", "definitions" : {...}, "anyOf" : [ ... ]},
         "B":{"id":"B.jsonschema#", "definitions" : {...}, "anyOf" : [ ... ]}
     },
     "anyOf":[
