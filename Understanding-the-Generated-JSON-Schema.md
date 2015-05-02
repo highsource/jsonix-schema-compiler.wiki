@@ -220,7 +220,7 @@ The `id` of the type is formed by using the `http://www.jsonix.org/jsonschemas/w
 
 ```json
 {
-    "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#string"
+    "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/string"
 }
 ```
 
