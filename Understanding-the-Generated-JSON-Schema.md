@@ -248,6 +248,33 @@ Property schemas will be explained in examples below. Structure of the property 
   * `elementRefs`
   * `anyElement`
 
+## Collection properties
+
+If a property is a collection property, schema of the collection items will be wrapped in the `array` schema.
+
+Example:
+
+```json
+"coord":{
+    "title":"coord",
+    "allOf":[
+        {
+            "type":"array",
+            "items":{
+                "$ref":"#/definitions/CoordType"
+            }
+        }
+    ],
+    "propertyType":"element",
+    "elementName":{
+        "localPart":"coord",
+        "namespaceURI":"http://www.opengis.net/gml"
+    }
+}
+```
+
+This is a collection property with `CoordType`-typed elements.
+
 ## Value property
 
 Example:
