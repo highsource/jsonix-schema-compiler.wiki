@@ -76,3 +76,40 @@ Here's what it looks like:
 ## Module schema `id`
 
 Module schema gets its own identifier. By default this is `${module.name}.jsonschema#`, so you'll get a schema `id` `A_B.jsonschema#` for the module named `A_B`. Module schema id is also [[configurable|Module Configuration]]. 
+
+# Top-level elements
+
+The `anyOf`-section of the JSON Schema for mappings declares JSON structures for the top-level elements.
+
+In the [standard mapping style](https://github.com/highsource/jsonix/wiki/Standard-Mapping-Style) top-level elements are represented by the following structure:
+
+* `name` - qualified name of the element;
+* `value` - typed value associated with this element.
+
+Accordingly, JSON Schema for top-level elements is declared as follows:
+
+```json
+{
+    "type":"object",
+    "properties":{
+        "name":{
+            "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/QName"
+        },
+        "value":{
+            "$ref":"#/definitions/MyComplexType"
+        }
+    },
+    "elementName":{
+        "localPart":"myComplexElement",
+        "namespaceURI":""
+    }
+}
+```
+
+Explanation:
+
+* the structure is an object with two properties `name` and `value`;
+* the `name` property is a qualified name (referring to the `QName` XML Schema type);
+* the `value` property refers to the schema of th type associated with this top-level element (typically declared in the `definitions` section);
+
+The top-level element schema also contains and additional `elementName` section which provides the name of the top-level element. This is not a JSON Schema keyword but is helpful to understand thereference to the original XML Schema.
