@@ -43,6 +43,12 @@ Here's what it looks like:
 }
 ```
 
+## Mapping schema `id`
+
+The `id` of the mapping schema is generated based on the [[Mapping Configuration]] (see the `schemaId` attribute). By default this will be `${mapping.targetNamespace}#`. For example, for the [XLink 1.0 XML Schema](http://www.w3.org/1999/xlink.xsd) you'll get `http://www.w3.org/1999/xlink#` as JSON Schema id, but you may also configure your own value.
+
+The schema `id` is important as it will be used to refer to that schema using the `$ref` property (see [the specification](http://tools.ietf.org/html/draft-pbryan-zyp-json-ref-030 for more information).
+
 # Multi-mapping module
 
 If the module contains several mappings, it's structure will be a bit more complex:
@@ -66,3 +72,7 @@ Here's what it looks like:
     ]
 }
 ```
+
+## Module schema `id`
+
+Module schema gets its own identifier. By default this is `${module.name}.jsonschema#`, so you'll get a schema `id` `A_B.jsonschema#` for the module named `A_B`. Module schema id is also [[configurable|Module Configuration]]. 
