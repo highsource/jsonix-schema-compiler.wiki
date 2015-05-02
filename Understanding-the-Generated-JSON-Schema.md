@@ -257,7 +257,7 @@ Example:
     "title":"value",
     "allOf":[
         {
-            "$ref":"http://www.jsonix.org/jsonschemas/w3c/1999/XMLSchema.jsonschema#/definitions/string"
+            "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/string"
         }
     ],
     "propertyType":"value"
@@ -277,7 +277,7 @@ Example:
     "title":"codeSpace",
     "allOf":[
         {
-            "$ref":"http://www.jsonix.org/jsonschemas/w3c/1999/XMLSchema.jsonschema#/definitions/string"
+            "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/string"
         }
     ],
     "propertyType":"attribute",
@@ -456,3 +456,31 @@ Example:
 ```
 
 ## Any element property
+
+Example:
+
+```json
+"any":{
+    "title":"any",
+    "allOf":[
+        {
+            "anyOf":[
+                {
+                    "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/dom"
+                },
+                {
+                    "type":"object",
+                    "properties":{
+                        "name":{
+                            "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#/definitions/QName"
+                        },
+                        "value":{
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "propertyType":"anyElement"
+}
+```
