@@ -17,6 +17,7 @@
     * [[Using the Generated JSON Schema]]
     * [[Limitations of the JSON Schema Generation]]
     * [[JSON Schema for XML Schema]]
+    * [[JSON Schema for Jsonix]]
 * [[Configuration]]
   * [[Configuration in Binding Files]]
   * [[Module Configuration]]
