@@ -229,3 +229,23 @@ For example, assume the `OffsetCurveType` extends the `AbstractCurveSegmentType`
     ]
 }
 ```
+
+# Properties
+
+Complex types may contain [properties](https://github.com/highsource/jsonix/wiki/Properties). In JSON Schema, these properties will be declared in the `properties` section of the JSON Schema of the comple type.
+
+## Value property
+
+## Attribute property
+
+## Any attribute property
+
+## Element property
+
+## Elements property
+
+## Element reference property
+
+## Element references property
+
+## Any element property
