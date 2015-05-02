@@ -234,15 +234,144 @@ For example, assume the `OffsetCurveType` extends the `AbstractCurveSegmentType`
 
 Complex types may contain [properties](https://github.com/highsource/jsonix/wiki/Properties). In JSON Schema, these properties will be declared in the `properties` section of the JSON Schema of the comple type.
 
+Property schemas will be explained in examples below. Structure of the property schemas depend on the type of the property (attribut, value, element property and so on), but have the following common parts:
+
+* `title` - name of the property;
+* `allOf` - declares the schema of the property contents;
+* `propertyType` - type of the property, one of:
+  * `value`
+  * `attribute`
+  * `anyAttribute`
+  * `element`
+  * `elements`
+  * `elementRef`
+  * `elementRefs`
+  * `anyElement`
+
 ## Value property
+
+Example:
+
+```json
+"value":{
+    "title":"value",
+    "allOf":[
+        {
+            "$ref":"http://www.jsonix.org/jsonschemas/w3c/1999/XMLSchema.jsonschema#/definitions/string"
+        }
+    ],
+    "propertyType":"value"
+}
+```
 
 ## Attribute property
 
+The attribute property contains the following additional sections:
+
+* `attributeName` - qualified name of the attribute in the originating XML Schema.
+
+Example:
+
+```json
+"codeSpace":{
+    "title":"codeSpace",
+    "allOf":[
+        {
+            "$ref":"http://www.jsonix.org/jsonschemas/w3c/1999/XMLSchema.jsonschema#/definitions/string"
+        }
+    ],
+    "propertyType":"attribute",
+    "attributeName":{
+        "localPart":"codeSpace",
+        "namespaceURI":""
+    }
+}
+```
+
 ## Any attribute property
+
+```json
+"otherAttributes":{
+    "title":"otherAttributes",
+    "allOf":[
+        {
+            "type":"object",
+            "additionalProperties":{
+                "type":"string"
+            }
+        }
+    ],
+    "propertyType":"anyAttribute"
+}
+```
 
 ## Element property
 
+The element property contains the following additional sections:
+
+* `elementName` - qualified name of the element in the originating XML Schema;
+* `wrapperElementName` - qualified name of the wrapper element (optional).
+
+```json
+"billTo":{
+    "title":"billTo",
+    "allOf":[
+        {
+            "$ref":"#/definitions/USAddress"
+        }
+    ],
+    "propertyType":"element",
+    "elementName":{
+        "localPart":"billTo",
+        "namespaceURI":""
+    }
+}
+```
+
 ## Elements property
+
+The elements property maps several elements and uses different types depending on the specific element name.
+
+This is represented by the `anyOf` section of the property. The `anyOf` section lists possible element mappings. Each of the element schemas refers to a certain type and includes a non-standard `elementName` section which specifies the name of the element for this type.
+
+The element property contains the following additional sections:
+
+* `wrapperElementName` - qualified name of the wrapper element (optional).
+
+```json
+"geometricPositionGroup":{
+    "title":"geometricPositionGroup",
+    "allOf":[
+        {
+            "anyOf":[
+                {
+                    "anyOf":[
+                        {
+                            "$ref":"#/definitions/DirectPositionType"
+                        }
+                    ],
+                    "elementName":{
+                        "localPart":"pos",
+                        "namespaceURI":"http://www.opengis.net/gml"
+                    }
+                },
+                {
+                    "anyOf":[
+                        {
+                            "$ref":"#/definitions/PointPropertyType"
+                        }
+                    ],
+                    "elementName":{
+                        "localPart":"pointProperty",
+                        "namespaceURI":"http://www.opengis.net/gml"
+                    }
+                }
+            ]
+        }
+    ],
+    "propertyType":"elements"
+}}
+```
 
 ## Element reference property
 
