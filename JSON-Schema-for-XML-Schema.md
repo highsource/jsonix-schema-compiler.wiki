@@ -4,9 +4,10 @@ Generated schemas reference types from the standard pre-defined XML Schema:
 
 [`http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema`](http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema)
 
-|XML Schema type     |Description                                                                                                |
+The table below explains how XML Schema types will be represented in JSON Schema.
+
+|XML Schema type     |JSON Schema representation                                                                                                |
 |--------------------|-----------------------------------------------------------------------------------------------------------|
-|`anyType`           |`{}`                                                                                                       |
 |`anySimpleType`     |`string`, `number`, `integer`, `boolean`, `null`                                                           |
 |`string`            |`string` or `null`                                                                                         |
 |`normalizedString`  |`string` with special pattern                                                                              |
