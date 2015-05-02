@@ -5,6 +5,24 @@
 Jsonix Schema Compiler supports the generation of the [JSON Schema](http://json-schema.org/latest/json-schema-core.html) alongside with Jsonix mappings.  
 The generated JSON Schema naturally matches the generated Jsonix mappings. It can be used to validate JavaScript objects after you unmarshall them from XML or before you marshall the as XML.
 
+Generates [Jsonix](https://github.com/highsource/jsonix) mappings and [JSON Schema](http://json-schema.org/latest/json-schema-validation.html) for XML Schemas.
+
+Example:
+
+```
+java -jar jsonix-schema-compiler-full.jar
+    -generateJsonSchema
+    -p PO
+    schemas/purchaseorder.xsd
+```
+
+Generates:
+
+* `PO.js` - Jsonix mappings
+* `PO.jsonschema` - JSON Schema
+
+Here's a example of the [generated JSON Schema](https://github.com/highsource/jsonix-schema-compiler/blob/master/demos/po-npm/mappings/PurchaseOrder.jsonschema).
+
 JSON Schema generation is explain in the following pages:
 
 * [[Turning on JSON Schema Generation]]
