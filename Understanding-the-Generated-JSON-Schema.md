@@ -113,3 +113,87 @@ Explanation:
 * the `value` property refers to the schema of th type associated with this top-level element (typically declared in the `definitions` section);
 
 The top-level element schema also contains and additional `elementName` section which provides the name of the top-level element. This is not a JSON Schema keyword but is helpful to understand thereference to the original XML Schema.
+
+Schemas of the top-level elements are listed in the `anyOf` section of the mapping's JSON Schema. The semantic of this is "any of this elements is exected on the top level".
+
+# Types
+
+Jsonix mapping typically declares [several types](https://github.com/highsource/jsonix/wiki/Types). Each type defined in the mapping will get its own schema which will be declared in the `definitions` section. Names of types will be used keys as keys in the `definitions` section; values are schemas of individual types.
+
+Example:
+
+```json
+{
+    "id":"PurchaseOrder.jsonschema#",
+    "definitions":{
+        "Items.Item":{ ... },
+        "PurchaseOrderType":{ ... },
+        "USAddress":{ ... },
+        "Items":{ ... },
+    }
+    "anyOf":[ ... ]
+}
+
+## Complex types
+
+Complex types are described in JSON Schema as follows:
+
+* `type` is `object`;
+* `title` is the name of the type;
+* `properties` lists properties of this complex type;
+
+JSON Schema for complex types also contains the following non-standard sections:
+
+* `typeType` is `classInfo` (Jsonix type of the type);
+* `typeName` - qualified name of the type in the originating XML Schema;
+* `propertiesOrder` - the order of properties of this type (this is irrelevant for JSON but useful for XML serialization).
+
+Example:
+
+```json
+{
+    "type":"object",
+    "title":"USAddress",
+    "properties":{
+        "name":{ ... },
+        "street":{ ... },
+        "city":{ ... },
+        "state":{ ... },
+        "zip":{ ... },
+        "country":{ ... }
+    },
+    "typeType":"classInfo",
+    "typeName":{
+        "localPart":"USAddress",
+        "namespaceURI":""
+    },
+    "propertiesOrder":[
+        "name",
+        "street",
+        "city",
+        "state",
+        "zip",
+        "country"
+    ]
+}
+
+## Inheritance
+
+If the type extends another type, then it's schema is combined with the schema of the base type using the `allOf` keyword.
+
+For example, assume the `OffsetCurveType` extends the `AbstractCurveSegmentType`. The schema for the `OffsetCurveType` will be composed as follows:
+
+```json
+"OffsetCurveType":{
+    "allOf":[
+        {
+            "$ref":"#/definitions/AbstractCurveSegmentType"
+        },
+        {
+            "type":"object",
+            "title":"OffsetCurveType",
+            ...
+        }
+    ]
+}
+```
