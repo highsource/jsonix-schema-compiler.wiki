@@ -209,6 +209,25 @@ Example:
     }
 }
 ```
+
+# Built-in types
+
+Jsonix uses a number of "built-in" types, for instance all the XML Schema simple types. To use these types, we refer to the standard pre-defined [[JSON Schema for XML Schema]]:
+
+[`http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema`](http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema)
+
+The `id` of the type is formed by using the `http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#` prefix and appending the local part of the type name. For example, `xs:string` will be referenced as follows:
+
+```json
+{
+    "$ref":"http://www.jsonix.org/jsonschemas/w3c/2001/XMLSchema.jsonschema#string"
+}
+```
+
+A few types are defined in the [[Jsonix own standard pre-defined JSON Schema|JSON Schema for Jsonix]]:
+
+[`http://www.jsonix.org/jsonschemas/jsonix/Jsonix.jsonschema`](http://www.jsonix.org/jsonschemas/jsonix/Jsonix.jsonschema)
+
 ## Inheritance
 
 If the type extends another type, then it's schema is combined with the schema of the base type using the `allOf` keyword.
