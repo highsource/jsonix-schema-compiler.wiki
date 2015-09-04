@@ -38,5 +38,7 @@
   * [[Simplifying Properties]]
 * [[Sample Projects]]
   * [[Sample PO Project]]
+* [[Troubleshooting]]
+  * [[EnumMemberSizeCap Limit]]
 * [[Development]]
   * [[Roadmap]]
