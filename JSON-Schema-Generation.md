@@ -7,10 +7,12 @@ The generated JSON Schema naturally matches the generated Jsonix mappings. It ca
 
 Generates [Jsonix](https://github.com/highsource/jsonix) mappings and [JSON Schema](http://json-schema.org/latest/json-schema-validation.html) for XML Schemas.
 
+Notice you have to install `npm install jsonix-schema-compiler` as the JAR in Jsonix lib is not the actual as Jsonix was not released for quite a while already.
+
 Example:
 
 ```
-java -jar jsonix-schema-compiler-full.jar
+java -jar node_modules/jsonix-schema-compiler/lib/jsonix-schema-compiler-full.jar 
     -generateJsonSchema
     -p PO
     schemas/purchaseorder.xsd
