@@ -11,6 +11,7 @@
   * [[Generating the Mapping Dependencies Property]]
   * [[XML Schema Features]]
     * [[Generating XML Schema Type Names]]
+    * [[XML Schema Builtin Type Mappings]]
   * [[JSON Schema Generation]]
     * [[Turning on JSON Schema Generation]]
     * [[Understanding the Generated JSON Schema]]
